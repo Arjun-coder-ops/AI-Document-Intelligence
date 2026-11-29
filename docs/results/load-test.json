@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-11-28T09:39:34.976Z",
+  "timestamp": "2026-11-29T09:41:04.642Z",
   "providerMode": "stub",
   "providerNote": "All latencies measured with simulated delays (Math.random timers), not real Gemini/Groq API calls. TTFT represents stub provider overhead only. For real-provider TTFT, run with REAL_PROVIDER=1 (n<=50).",
   "concurrentUsers": 50,
-  "totalRequests": 1192,
-  "successfulRequests": 1192,
+  "totalRequests": 1187,
+  "successfulRequests": 1187,
   "failedRequests": 0,
   "errorRate": 0,
-  "throughputReqPerSec": 228.05,
+  "throughputReqPerSec": 226.22,
   "latenciesMs": {
-    "p50": 215,
+    "p50": 216,
     "p90": 243,
-    "p95": 246,
+    "p95": 247,
     "p99": 249,
-    "min": 178,
+    "min": 179,
     "max": 250
   },
   "ttftMs": {
     "label": "stub-provider-overhead (not real model TTFT)",
-    "p50": 98,
+    "p50": 97,
     "p95": 111,
     "p99": 115
   },
