@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T13:58:13.789Z",
+  "timestamp": "2026-12-10T16:11:20.752Z",
   "configName": "baseline-dense",
   "sampleCount": 122,
   "testSampleCount": 77,
@@ -50,9 +50,9 @@
     "abstentionRecall": 0.9
   },
   "latencyMs": {
-    "p50": 13.81,
-    "p95": 18.39,
-    "mean": 14.55
+    "p50": 12.54,
+    "p95": 14.17,
+    "mean": 12.87
   },
   "costPer1kQueries": 0.02,
   "passedThresholds": false,
