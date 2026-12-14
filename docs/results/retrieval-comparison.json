@@ -1,6 +1,6 @@
 {
   "baseline-dense": {
-    "timestamp": "2026-12-13T15:17:13.401Z",
+    "timestamp": "2026-12-14T16:38:49.820Z",
     "configName": "baseline-dense",
     "sampleCount": 122,
     "testSampleCount": 77,
@@ -51,9 +51,9 @@
       "abstentionRecall": 0.9
     },
     "latencyMs": {
-      "p50": 14.49,
-      "p95": 16.36,
-      "mean": 14.7
+      "p50": 17.67,
+      "p95": 20.28,
+      "mean": 18.09
     },
     "costPer1kQueries": 0.02,
     "passedThresholds": false,
@@ -62,7 +62,7 @@
     ]
   },
   "lexical-only": {
-    "timestamp": "2026-12-13T15:17:14.646Z",
+    "timestamp": "2026-12-14T16:38:51.262Z",
     "configName": "lexical-only",
     "sampleCount": 122,
     "testSampleCount": 77,
@@ -113,9 +113,9 @@
       "abstentionRecall": 1
     },
     "latencyMs": {
-      "p50": 14.9,
-      "p95": 22.09,
-      "mean": 15.52
+      "p50": 17.58,
+      "p95": 20.73,
+      "mean": 18
     },
     "costPer1kQueries": 0,
     "passedThresholds": false,
@@ -125,7 +125,7 @@
     ]
   },
   "hybrid": {
-    "timestamp": "2026-12-13T15:17:15.857Z",
+    "timestamp": "2026-12-14T16:38:52.826Z",
     "configName": "hybrid",
     "sampleCount": 122,
     "testSampleCount": 77,
@@ -176,16 +176,16 @@
       "abstentionRecall": 0.9
     },
     "latencyMs": {
-      "p50": 14.56,
-      "p95": 16.91,
-      "mean": 14.89
+      "p50": 18.01,
+      "p95": 21.89,
+      "mean": 18.73
     },
     "costPer1kQueries": 0.02,
     "passedThresholds": true,
     "thresholdFailures": []
   },
   "hybrid-rerank": {
-    "timestamp": "2026-12-13T15:17:17.098Z",
+    "timestamp": "2026-12-14T16:38:54.319Z",
     "configName": "hybrid-rerank",
     "sampleCount": 122,
     "testSampleCount": 77,
@@ -236,9 +236,9 @@
       "abstentionRecall": 0.9
     },
     "latencyMs": {
-      "p50": 15.25,
-      "p95": 16.96,
-      "mean": 15.33
+      "p50": 18.23,
+      "p95": 20.87,
+      "mean": 18.49
     },
     "costPer1kQueries": 0.13,
     "passedThresholds": true,
