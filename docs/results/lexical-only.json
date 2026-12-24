@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T08:05:07.389Z",
+  "timestamp": "2026-12-24T08:04:49.055Z",
   "configName": "lexical-only",
   "sampleCount": 122,
   "testSampleCount": 77,
@@ -50,9 +50,9 @@
     "abstentionRecall": 1
   },
   "latencyMs": {
-    "p50": 21.62,
-    "p95": 24.73,
-    "mean": 21.88
+    "p50": 22.98,
+    "p95": 26.15,
+    "mean": 23.38
   },
   "costPer1kQueries": 0,
   "passedThresholds": false,
