@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T07:59:40.514Z",
+  "timestamp": "2026-12-27T07:59:41.441Z",
   "configName": "hybrid",
   "sampleCount": 122,
   "testSampleCount": 77,
@@ -50,9 +50,9 @@
     "abstentionRecall": 0.9
   },
   "latencyMs": {
-    "p50": 14.49,
-    "p95": 17.14,
-    "mean": 14.82
+    "p50": 11.99,
+    "p95": 13.98,
+    "mean": 12.23
   },
   "costPer1kQueries": 0.02,
   "passedThresholds": true,
